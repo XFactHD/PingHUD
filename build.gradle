@@ -3,11 +3,11 @@ plugins {
     id 'eclipse'
     id 'idea'
     id 'maven-publish'
-    id 'net.neoforged.moddev' version '2.0.141'
+    id 'net.neoforged.moddev' version '2.0.147'
 }
 
 version = mod_version
-group = 'xfacthd.pinghud'
+group = 'io.github.xfacthd.pinghud'
 
 base {
     archivesName = 'PingHUD'

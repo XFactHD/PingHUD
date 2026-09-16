@@ -8,7 +8,7 @@ issueTrackerURL="https://github.com/XFactHD/PingHUD"
     version="${mod_version}"
     displayName="PingHUD"
     displayURL="https://www.curseforge.com/minecraft/mc-mods/pinghud"
-    logoFile="logo.png"
+    iconFile="icon.png"
     authors="XFactHD"
     description=''''''
     
