@@ -2,6 +2,7 @@ package io.github.xfacthd.pinghud;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.Hud;
 import net.minecraft.client.gui.components.PlayerTabOverlay;
 import net.minecraft.client.multiplayer.PlayerInfo;
 
@@ -13,8 +14,8 @@ public final class CustomPlayerTabOverlay extends PlayerTabOverlay {
 
     private final Minecraft minecraft;
 
-    public CustomPlayerTabOverlay(Minecraft mc) {
-        super(mc, mc.gui.hud);
+    public CustomPlayerTabOverlay(Minecraft mc, Hud hud) {
+        super(mc, hud);
         this.minecraft = mc;
     }
 

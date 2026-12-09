@@ -7,10 +7,10 @@ import org.spongepowered.asm.mixin.injection.ModifyArg;
 import io.github.xfacthd.pinghud.CustomPlayerTabOverlay;
 
 @Mixin(PlayerTabOverlay.class)
-public class MixinPlayerTabOverlay {
+abstract class MixinPlayerTabOverlay {
     @SuppressWarnings("MethodMayBeStatic")
-    @ModifyArg(method = "extractRenderState", at = @At(value = "INVOKE", target = "Ljava/lang/Math;min(II)I"), index = 0)
-    private int adjustColumnWidth(int first) {
+    @ModifyArg(method = "extractContents", at = @At(value = "INVOKE", target = "Ljava/lang/Math;min(II)I"), index = 0)
+    private int pinghud$adjustColumnWidth(int first) {
         return first - 11 + CustomPlayerTabOverlay.getPingDisplayWidth();
     }
 }
